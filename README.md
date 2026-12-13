@@ -28,8 +28,6 @@ The analysis was conducted in R and R Markdown.
 
 The raw data files are not included in this repository because ISS, Compustat, and CRSP data are subject to database access and licensing restrictions.
 
-To reproduce the analysis, users with the appropriate data access need to place the following files in the same directory as `Project_Group12.Rmd`:
-
 - `iss_directors.csv`
 - `compustat_full.csv`
 - `crsp.csv`
@@ -43,5 +41,3 @@ The R Markdown file uses the following packages:
 - `knitr`
 - `broom`
 - `stargazer`
-
-Rendering the PDF also requires an R Markdown/Pandoc setup with LaTeX support.
